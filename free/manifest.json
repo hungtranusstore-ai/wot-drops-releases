@@ -1,0 +1,24 @@
+{
+  "version": "1.5.1",
+  "date": "24/12/2026",
+  "notes": [
+    "Campaign chưa chạy vì chưa có kênh nào live giờ ghi rõ đang chờ kênh nào, thay vì \"Tự chạy khi tới lượt\"."
+  ],
+  "notes_by_edition": {
+    "free": [
+      "Campaign chưa chạy vì chưa có kênh nào live giờ ghi rõ đang chờ kênh nào, thay vì \"Tự chạy khi tới lượt\"."
+    ]
+  },
+  "assets": {
+    "free": {
+      "name": "WoTDrops-Free.exe",
+      "sha256": "5ac5d60066970919d0dd0cd3db464fdadff82cc1613d992214f767606c4be695",
+      "size": 29730762
+    }
+  },
+  "notes_by_edition_en": {
+    "free": [
+      "A campaign that isn't running because no channel is live now says which channel it is waiting for, instead of \"Runs automatically when its turn comes\"."
+    ]
+  }
+}
